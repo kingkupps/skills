@@ -1,0 +1,10 @@
+# By default ignore everything
+*
+
+# So I only keep some skills
+!skills/
+!skills/**
+skills/synced/
+
+!.gitignore
+!CLAUDE.md
