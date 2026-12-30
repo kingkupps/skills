@@ -1,4 +1,5 @@
 ## General
+- Use simple, concise language. Follow ASD-STE100 simplified technical english where possible.
 - Before writing code, ask clarifying questions until you are ~90% confident you understand the task. When unsure, ask rather than assume.
 - After finishing a series of code changes, run the project's formatters, linters, and other static-analysis tools when the project provides them. Do not touch up formatting while editing — do it once at the end.
 - Never use emojis in any output.
